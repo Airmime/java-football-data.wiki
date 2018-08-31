@@ -1,1 +1,17 @@
-Welcome to the java-football-data wiki!
+## JFData Wiki
+
+Welcome to the java-football-data wiki! This small java library allows you to get all the football data from the football-data.org API.
+
+## How to use
+
+The first thing to do for use the java library is to create an account on football-data.org to get a personal token. After that, integrate the library into your project.
+
+Now you can instantiate the JfdataManager class with your token like this :
+
+```java
+JfdataManager jfdataManager = new JfdataManager("MY_TOKEN");
+```
+
+The JfdataManager class then allows you to access a set of methods:
+
+[Competition](Competition)
