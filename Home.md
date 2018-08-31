@@ -19,3 +19,7 @@ The JfdataManager class then allows you to access a set of methods:
 * [Get players datas](Player)
 * [Get standings datas](Standing)
 * [Get teams datas](Team)
+
+## Football-data.org
+
+All data comes from football-data.org's API, for more informations, [visit the website.](https://www.football-data.org) 
