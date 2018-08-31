@@ -4,7 +4,7 @@ Welcome to the java-football-data wiki! This small java library allows you to ge
 
 ## How to use
 
-The first thing to do for use the java library is to create an account on football-data.org to get a personal token. After that, integrate the library into your project.
+The first thing to do for use the java library is to [create an account on football-data.org](https://www.football-data.org/client/register) to get a personal token. After that, integrate the library into your project.
 
 Now you can instantiate the JfdataManager class with your token like this :
 
