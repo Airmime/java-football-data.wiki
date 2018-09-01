@@ -15,7 +15,7 @@ JfdataManager jfdataManager = new JfdataManager("MY_TOKEN");
 The JfdataManager class then allows you to access a set of methods:
 
 * [Get competitions datas](Competition)
-* [Get matchs datas](Match)
+* [Get matches datas](Match)
 * [Get players datas](Player)
 * [Get standings datas](Standing)
 * [Get teams datas](Team)
