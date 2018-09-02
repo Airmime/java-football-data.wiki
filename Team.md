@@ -2,14 +2,14 @@
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-TeamListModel actual = jfdataManager.GetTeamsByCompetition(2015);
+TeamListModel actual = jfdataManager.getTeamsByCompetition(2015);
 ```
 
 ## Get team by id
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-TeamModel actual = jfdataManager.GetTeam(18);
+TeamModel actual = jfdataManager.getTeam(18);
 ```
 
 ## Team Class Diagram
