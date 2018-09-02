@@ -2,13 +2,13 @@
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-MatchListModel actual = jfdataManager.getMatchByCompetition(2015);
+MatchListModel actual = jfdataManager.getMatchesByCompetition(2015);
 ```
 
 ## Get matches by team
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-MatchListModel actual = jfdataManager.getMatchByTeam(527);
+MatchListModel actual = jfdataManager.getMatchesByTeam(527);
 ```
 
 ## Get match by id
