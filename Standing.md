@@ -2,7 +2,7 @@
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-StandingModel actual = jfdataManager.getStanding(2015);
+Standing actual = jfdataManager.getStanding(2015);
 ```
 
 ## Standing Class Diagram
