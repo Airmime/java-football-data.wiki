@@ -2,14 +2,14 @@
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-CompetitionListModel actual = jfdataManager.getAllCompetitions();
+CompetitionList actual = jfdataManager.getAllCompetitions();
 ```
 
 ## Get competition by id
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-CompetitionModel actual = jfdataManager.getCompetition(2015);
+Competition actual = jfdataManager.getCompetition(2015);
 ```
 
 ## Competition Class Diagram
