@@ -2,7 +2,7 @@
 
 ```java
 JfdataManager jfdataManager = new JfdataManager(TOKEN);
-PlayerModel actual = jfdataManager.getPlayer(44);
+Player actual = jfdataManager.getPlayer(44);
 ```
 
 ## Player Class Diagram
