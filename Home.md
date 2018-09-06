@@ -22,6 +22,8 @@ The JfdataManager class then allows you to access a set of methods:
 * [Get standings datas](Standing)
 * [Get teams datas](Team)
 
+You can also consult the page for unit tests [the page for unit tests](Tests).
+
 ## Dependencies
 
 This project is based on the Apache Maven package manager. 
