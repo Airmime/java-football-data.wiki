@@ -30,8 +30,6 @@ This project is based on the Apache Maven package manager.
 
 The only external package used in this library is [Google's Gson](https://github.com/google/gson), it allows to transform the JSON object from the football-data.org API into a JAVA object.
 
-Dependencies :
-
 ## Football-data.org
 
 All data comes from football-data.org's API, for more informations, [visit the website.](https://www.football-data.org) 
